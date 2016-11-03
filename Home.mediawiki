@@ -1,2 +1,2 @@
 = Welcome to the B2260 wiki! =
-[Initial Home page]
+[Home]
